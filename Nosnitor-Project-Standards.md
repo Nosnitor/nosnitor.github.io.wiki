@@ -1,5 +1,3 @@
-# Nosnitor Project Standards
-
 The ProjectStandards project packages Code Analysis rulesets for use by applications into NuGet package(s). The following rulesets are included:
 
 | Ruleset                                                                                                                       | Description                                                         |
