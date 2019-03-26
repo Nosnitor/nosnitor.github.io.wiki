@@ -1,4 +1,4 @@
-![Nosnitor ProjectStandards](Media/Title/ProjectStandards-Title.png)
+![Nosnitor ProjectStandards](https://github.com/Nosnitor/nosnitor.github.io/blob/master/Media/ProjectStandards-Title.png?raw=true)
 
 [![Build Status](https://nosnitor.visualstudio.com/ProjectStandards/_apis/build/status/ProjectStandards-CI?branchName=master)](https://nosnitor.visualstudio.com/ProjectStandards/_build/latest?definitionId=55&branchName=master)
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=ProjectStandards&metric=alert_status)](https://sonarcloud.io/dashboard?id=ProjectStandards)
