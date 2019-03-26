@@ -1,14 +1,20 @@
-The ProjectStandards project packages Code Analysis rulesets for use by applications into NuGet package(s). The following rulesets are included:
+![Nosnitor ProjectStandards](Media/Title/ProjectStandards-Title.png)
 
-| Ruleset                                                                                                                       | Description                                                         |
-|:------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------|
+[![Build Status](https://nosnitor.visualstudio.com/ProjectStandards/_apis/build/status/ProjectStandards-CI?branchName=master)](https://nosnitor.visualstudio.com/ProjectStandards/_build/latest?definitionId=55&branchName=master)
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=ProjectStandards&metric=alert_status)](https://sonarcloud.io/dashboard?id=ProjectStandards)
+[![Coverage](https://sonarcloud.io/api/project_badges/measure?project=ProjectStandards&metric=coverage)](https://sonarcloud.io/dashboard?id=ProjectStandards)
+[![Release badge](https://nosnitor.vsrm.visualstudio.com/_apis/public/Release/badge/67c00d63-d092-4492-933e-408490523d91/1/4)](https://nosnitor.vsrm.visualstudio.com/_apis/public/Release/badge/67c00d63-d092-4492-933e-408490523d91/1/4)
+[![Nosnitor.ProjectStandards package at NuGet.org](https://nosnitor.feeds.visualstudio.com/_apis/public/Packaging/Feeds/ce90d72e-2e21-479e-a251-735363b85cb7/Packages/91a3f939-ef7d-46bd-9dec-1580737ae2bc/Badge)](https://www.nuget.org/packages/Nosnitor.ProjectStandards)
+
+## About Nosnitor ProjectStandards
+The ProjectStandards project packages Visual Studio/FxCop Code Analysis rulesets for use by applications into NuGet package(s). The following rulesets are included:
+
+| Ruleset | Description |
+|:---|:---|
 | [Nosnitor.ruleset](../../Source/ProjectStandards/Nosnitor.ProjectStandards/Rulesets/Nosnitor.ruleset)                         | The primary code analysis ruleset used by Nosnitor applications.    |
 | [Nosnitor.TestProject.ruleset](../../Source/ProjectStandards/Nosnitor.ProjectStandards/Rulesets/Nosnitor.TestProject.ruleset) | The primary code analysis ruleset used by Nosnitor test assemblies. |
 
-## Important Links
-
-* [ProjectStandards Wiki](https://nosnitor.visualstudio.com/ProjectStandards/_wiki?pagePath=%2FNosnitor.ProjectStandards-Wiki)
-* [Package on www.nuget.org](https://www.nuget.org/packages/Nosnitor.ProjectStandards)
+More information can be found on the [ProjectStandards Wiki](https://nosnitor.visualstudio.com/ProjectStandards/_wiki?pagePath=%2FNosnitor.ProjectStandards-Wiki).
 
 ## Usage
 
