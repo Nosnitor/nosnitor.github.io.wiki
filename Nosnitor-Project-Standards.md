@@ -1,5 +1,7 @@
 ![Nosnitor ProjectStandards](https://github.com/Nosnitor/nosnitor.github.io/blob/master/Media/ProjectStandards-Title.png?raw=true)
 
+[Nosnitor Corporation](https://www.rcsit.com)
+
 [![Build Status](https://nosnitor.visualstudio.com/ProjectStandards/_apis/build/status/ProjectStandards-CI?branchName=master)](https://nosnitor.visualstudio.com/ProjectStandards/_build/latest?definitionId=55&branchName=master)
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=ProjectStandards&metric=alert_status)](https://sonarcloud.io/dashboard?id=ProjectStandards)
 [![Coverage](https://sonarcloud.io/api/project_badges/measure?project=ProjectStandards&metric=coverage)](https://sonarcloud.io/dashboard?id=ProjectStandards)
@@ -16,29 +18,74 @@ The ProjectStandards project packages Visual Studio/FxCop Code Analysis rulesets
 
 More information can be found on the [ProjectStandards Wiki](https://nosnitor.visualstudio.com/ProjectStandards/_wiki?pagePath=%2FNosnitor.ProjectStandards-Wiki).
 
+## Install
+Add the [ProjectStandards NuGet package](https://www.nuget.org/packages/Nosnitor.ProjectStandards) to your project.
+
 ## Usage
 
-Add the ProjectStandards package to your project and the applicable code analysis ruleset will automatically be applied when code analysis is run.
+### Code Analysis
 
-The ruleset that is applied is determined based on the following conditions:
+The following is the default behavior for how the code analysis ruleset is applied:
 
-1. Defined by UseTestProjectStandards variable in the project file. For example, in a TestProject.csproj:
-	```
-	<PropertyGroup>
-		<UseTestProjectStandards>True</UseTestProjectStandards>
-	</PropertyGroup>
-	```
+##### Standard Project
+Ruleset: Nosnitor
 
-	If set, this value will override all other conditions.
+A standard Visual Studio project file.
 
-2. Defined by test project type.
+##### Test Project
+Ruleset: Nosnitor.TestProject
 
-	The project definition contians elements that indicate that the project is a test project. The following elements are used:
+A project with any of the following attributes:
+ * ProjectTypeGuids contains Test project type (3AC096D0-A1C2-E12C-1390-A8335801FDAB)
+ * TestProjectType is defined
+ * IsCodedUITest is true
 
-	* ProjectTypeGuids contains Test project type (3AC096D0-A1C2-E12C-1390-A8335801FDAB).
-	* TestProjectType is defined.
-	* IsCodedUITest is true.
+#### Customizing code analysis behavior
 
-3. Default to Nosnitor.ruleset.
+The default behavior can be overridden by using the UseTestProjectStandards property in the project file.
 
-	If none of the other conditions are met, the Nosnitor.ruleset file will be used.
+If true, the Nostnitor.TestProject ruleset will be used.
+
+For example:
+```
+<PropertyGroup>
+	<UseTestProjectStandards>True</UseTestProjectStandards>
+</PropertyGroup>
+```
+
+If set, this value will override all other conditions.
+
+## Contributing
+
+Developers contributing to other Nosnitor projects are encouraged to contributing to the ProjectStandards project if need be.
+
+### Developer environment
+
+#### Requirements
+
+* Powershell v3+
+* Visual Studio Enterprise 2017
+
+### Building and Testing
+
+The project can be built using the following command from the root of the project:
+
+    .\Build.ps1
+
+Automated testing can be executed by using the following command from the root of the project:
+
+    .\Test.ps1
+
+## License
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+[http://www.apache.org/licenses/LICENSE-2.0](http://www.apache.org/licenses/LICENSE-2.0)
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
